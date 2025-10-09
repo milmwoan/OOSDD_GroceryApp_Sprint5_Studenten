@@ -34,8 +34,8 @@
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="*"/>
                             </Grid.ColumnDefinitions>
-                            <Label Grid.Column="0" Text="{Binding Client.EmailAddress}" VerticalOptions="Center"/>
-                            <Label Grid.Column="1" Text="{Binding GroceryList.Name}" VerticalOptions="Center" HorizontalOptions="End" Margin="0,0,10,0"/>
+                            <Label Grid.Column="0" Text="{Binding GroceryList.Name}" VerticalOptions="Center" HorizontalOptions="Start"  Margin="0,0,10,0"/>
+                            <Label Grid.Column="1" Text="{Binding Client.Name}" VerticalOptions="Center" HorizontalOptions="End"/>
                         </Grid>
                     </DataTemplate>
                 </CollectionView.ItemTemplate>
